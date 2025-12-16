@@ -1,0 +1,1 @@
+print("Descriptive statistics:\n", df.describe())
