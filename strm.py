@@ -51,6 +51,6 @@ if submitted:
     probability = model.predict_proba(input_data)[0][1]
 
     st.subheader("Prediction Result")
-    st.write("### **At Risk **" if prediction == 1 else "### **Not at Risk **")
+    st.write("At Risk " if prediction == 1 else " Not at Risk")
     
     st.write(f"### Probability: {probability:.2f}")
